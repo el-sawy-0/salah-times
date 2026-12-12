@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مواقيت الصلاة في مصر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <h1>مواقيت الصلاة</h1>
+      <p class="subtitle">توقيت جمهورية مصر العربية</p>
+    </header>
+
+    <div class="city-picker">
+      <label for="city">المدينة</label>
+      <select id="city">
+        <option value="Cairo">القاهرة</option>
+        <option value="Giza">الجيزة</option>
+        <option value="Alexandria">الإسكندرية</option>
+        <option value="Tanta">طنطا</option>
+        <option value="Mansoura">المنصورة</option>
+        <option value="Assiut">أسيوط</option>
+        <option value="Aswan">أسوان</option>
+      </select>
+    </div>
+
+    <p id="date" class="hijri-date hidden"></p>
+
+    <p id="loading" class="status-text">جاري تحميل المواقيت…</p>
+
+    <div id="error" class="error-box hidden">
+      <p class="error-title">مش قادر أجيب المواقيت دلوقتي.</p>
+      <p class="error-hint">اتأكد إن النت شغال وجرب تاني.</p>
+      <button id="retry" type="button" class="retry-btn">حاول تاني</button>
+    </div>
+
+    <ul id="times" class="times-list hidden"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

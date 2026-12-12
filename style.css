@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px;
+  font-family: "Cairo", Tahoma, Arial, system-ui, -apple-system, sans-serif;
+  background: linear-gradient(145deg, #0d4f4b 0%, #115e59 50%, #0f3d3e 100%);
+  color: #1e293b;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background-color: #ffffff;
+  border-radius: 18px;
+  padding: 24px 20px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card-header h1 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #0f524c;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 0.92rem;
+  color: #64748b;
+}
+
+.city-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.city-picker label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.city-picker select {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #0f172a;
+  background-color: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.city-picker select:hover {
+  border-color: #0f766e;
+}
+
+.city-picker select:focus {
+  outline: 3px solid #99f6e4;
+  outline-offset: 2px;
+  border-color: #0f766e;
+}
+
+.hijri-date {
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0f766e;
+  background-color: #f0fdfa;
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.status-text {
+  text-align: center;
+  padding: 32px 12px;
+  font-size: 1rem;
+  color: #475569;
+}
+
+.error-box {
+  text-align: center;
+  padding: 24px 12px;
+  background-color: #fef2f2;
+  border-radius: 12px;
+}
+
+.error-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #991b1b;
+  margin-bottom: 6px;
+}
+
+.error-hint {
+  font-size: 0.9rem;
+  color: #7f1d1d;
+  margin-bottom: 14px;
+}
+
+.retry-btn {
+  padding: 9px 22px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #0f766e;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.retry-btn:hover {
+  background-color: #0d5e58;
+}
+
+.retry-btn:focus {
+  outline: 3px solid #99f6e4;
+  outline-offset: 2px;
+}
+
+.times-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.prayer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background-color: #f4faf9;
+  border-inline-start: 4px solid #0f766e;
+  border-radius: 10px;
+}
+
+.prayer-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.prayer-time {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f524c;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 360px) {
+  .card {
+    padding: 18px 14px;
+  }
+
+  .card-header h1 {
+    font-size: 1.45rem;
+  }
+
+  .prayer-row {
+    padding: 10px 12px;
+  }
+}
